@@ -1,0 +1,27 @@
+[main]
+  subtitle = "连接你我"
+  description = "Telegether - 连接与分享的平台"
+
+[sidebar]
+  compact = false
+  emoji = "🌐"
+  avatar = "img/avatar.png"
+
+[article]
+  math = false
+  toc = true
+  readingTime = true
+
+[comments]
+  enabled = false
+
+[widgets]
+  homepage = [
+    { type = "search" },
+    { type = "categories" },
+    { type = "archives" },
+    { type = "tag-cloud" }
+  ]
+  page = [
+    { type = "toc" }
+  ]

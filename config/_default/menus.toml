@@ -1,0 +1,29 @@
+[[social]]
+  identifier = "github"
+  name = "GitHub"
+  url = "https://github.com/DOKI666-plus"
+  params.icon = "brand-github"
+
+[[main]]
+  identifier = "posts"
+  name = "文章"
+  url = "/post/"
+  weight = 1
+
+[[main]]
+  identifier = "archives"
+  name = "归档"
+  url = "/archives/"
+  weight = 2
+
+[[main]]
+  identifier = "search"
+  name = "搜索"
+  url = "/search/"
+  weight = 3
+
+[[main]]
+  identifier = "about"
+  name = "关于"
+  url = "/about/"
+  weight = 4

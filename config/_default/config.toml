@@ -1,0 +1,13 @@
+baseurl = "https://telegether.me/"
+title = "Telegether"
+theme = "hugo-theme-stack"
+
+hasCJKLanguage = true
+defaultContentLanguage = "zh-cn"
+
+[pagination]
+  pagerSize = 5
+
+[Permalinks]
+  post = "/p/:slug/"
+  page = "/:slug/"
