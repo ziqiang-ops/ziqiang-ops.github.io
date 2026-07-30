@@ -1,0 +1,44 @@
+baseURL = 'https://telegether.me/'
+locale = 'zh-cn'
+title = 'Telegether'
+theme = 'PaperMod'
+
+[params]
+  description = 'Telegether - 连接你我'
+
+  [params.homeInfoParams]
+    title = '👋 欢迎来到 Telegether'
+    content = '这是一个由 Hugo + PaperMod 驱动的网站，托管在 GitHub Pages。'
+
+  # 社交链接
+  [[params.socialIcons]]
+    name = 'github'
+    url = 'https://github.com/DOKI666-plus'
+
+  # 显示选项
+  ShowReadingTime = true
+  ShowShareButtons = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowToc = true
+
+[menu]
+  [[menu.main]]
+    identifier = 'archives'
+    name = '文章归档'
+    url = '/archives/'
+    weight = 10
+  [[menu.main]]
+    identifier = 'tags'
+    name = '标签'
+    url = '/tags/'
+    weight = 20
+  [[menu.main]]
+    identifier = 'search'
+    name = '搜索'
+    url = '/search/'
+    weight = 30
+
+[outputs]
+  home = ['HTML', 'RSS', 'JSON']
