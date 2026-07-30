@@ -1,6 +1,13 @@
+mainSections = ["post"]
+rssFullContent = true
+favicon = "img/avatar.png"
+
 [main]
   subtitle = "连接你我"
   description = "Telegether - 连接与分享的平台"
+
+[footer]
+  since = 2026
 
 [sidebar]
   compact = false
@@ -18,9 +25,9 @@
 [widgets]
   homepage = [
     { type = "search" },
-    { type = "categories" },
-    { type = "archives" },
-    { type = "tag-cloud" }
+    { type = "archives", params = { limit = 5 } },
+    { type = "categories", params = { limit = 10 } },
+    { type = "tag-cloud", params = { limit = 10 } }
   ]
   page = [
     { type = "toc" }
