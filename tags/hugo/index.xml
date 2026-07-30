@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Hugo on Telegether</title><link>https://telegether.me/tags/hugo/</link><description>Recent content in Hugo on Telegether</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><lastBuildDate>Thu, 30 Jul 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://telegether.me/tags/hugo/index.xml" rel="self" type="application/rss+xml"/><item><title>你好，世界！</title><link>https://telegether.me/p/hello-world/</link><pubDate>Thu, 30 Jul 2026 00:00:00 +0000</pubDate><guid>https://telegether.me/p/hello-world/</guid><description>&lt;h1 id="你好世界"&gt;你好，世界！🌍
+&lt;/h1&gt;&lt;p&gt;这是由 &lt;strong&gt;Hugo&lt;/strong&gt; 驱动的第一篇博客文章。&lt;/p&gt;
+&lt;h2 id="hugo-是什么"&gt;Hugo 是什么？
+&lt;/h2&gt;&lt;p&gt;Hugo 是一个用 Go 编写的高速静态网站生成器，它可以将 Markdown 内容转换为完整的 HTML 网站。&lt;/p&gt;
+&lt;h2 id="为什么选择-hugo"&gt;为什么选择 Hugo？
+&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;⚡ &lt;strong&gt;极速构建&lt;/strong&gt;：毫秒级完成页面生成&lt;/li&gt;
+&lt;li&gt;📝 &lt;strong&gt;Markdown 写作&lt;/strong&gt;：用纯文本写文章&lt;/li&gt;
+&lt;li&gt;🎨 &lt;strong&gt;丰富的主题&lt;/strong&gt;：社区提供大量精美主题&lt;/li&gt;
+&lt;li&gt;🚀 &lt;strong&gt;一键部署&lt;/strong&gt;：轻松部署到 GitHub Pages&lt;/li&gt;
+&lt;/ul&gt;
+
+ &lt;blockquote&gt;
+ &lt;p&gt;本站托管在 GitHub Pages，通过 GitHub Actions 自动构建和部署。&lt;/p&gt;
+
+ &lt;/blockquote&gt;</description></item></channel></rss>
